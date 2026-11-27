@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GALLERY ROYAL&CO.//Opening//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:unintended-house-opening-20261204@royalnco.github.io
+DTSTAMP:20261127T000000Z
+DTSTART:20261204T080000Z
+DTEND:20261204T110000Z
+SUMMARY:김윤환 : UNINTENDED HOUSE 오프닝 리셉션
+LOCATION:갤러리로얄\, 서울 강남구 논현로 709 로얄앤코하우스 B1
+DESCRIPTION:전시 기간 2026. 12. 4 – 2027. 2. 13\nhttps://royalnco.github.io/unintended-house/
+URL:https://royalnco.github.io/unintended-house/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UNINTENDED HOUSE — Opening Reception</title>
+<meta name="description" content="김윤환 : 언인텐디드 하우스 · 오프닝 리셉션 2026. 12. 4 (금) 17:00–20:00 · 갤러리로얄">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GALLERY ROYAL&amp;CO.">
+<meta property="og:title" content="김윤환 : UNINTENDED HOUSE — 오프닝에 초대합니다">
+<meta property="og:description" content="2026. 12. 4 (금) 17:00–20:00 · 갤러리로얄 (서울 강남구 논현로 709 B1)">
+<meta property="og:url" content="https://royalnco.github.io/unintended-house/">
+<meta property="og:image" content="https://royalnco.github.io/unintended-house/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f1ec">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#231f20; --sub:#58595b; --mute:#8a8580; --line:#e4ded5;
+  --paper:#ffffff; --ground:#f4f1ec;
+  --serif:"Libre Caslon Display", "Times New Roman", serif;
+  --sans:"General Sans", "Pretendard", -apple-system, sans-serif;
+  --ko:"Pretendard", -apple-system, "Apple SD Gothic Neo", sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--ground);color:var(--ink);font-family:var(--ko);-webkit-font-smoothing:antialiased}
+.wrap{max-width:480px;margin:0 auto;background:var(--paper);min-height:100vh}
+a{color:inherit}
+
+/* HERO */
+.hero{position:relative;height:100svh;min-height:560px;max-height:960px;overflow:hidden;color:#fff}
+.hero img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;
+  transform:scale(1.04);animation:settle 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+.hero::after{content:"";position:absolute;inset:0;background:
+  radial-gradient(ellipse 80% 24% at 50% 40%,rgba(60,42,25,.18),rgba(60,42,25,0) 70%),
+  linear-gradient(to top,rgba(50,35,20,.28),rgba(50,35,20,0) 26%),
+  linear-gradient(to bottom,rgba(50,35,20,.18),rgba(50,35,20,0) 16%)}
+.hero > *:not(.ph){position:absolute;z-index:1;left:0;right:0}
+.hero .house{top:calc(22px + env(safe-area-inset-top));left:12px;right:auto;width:200px}
+.hero .stack{top:36%;text-align:center}
+.hero .artist{font-family:var(--serif);font-size:15px;letter-spacing:.16em;margin-right:-.16em}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,12.5vw,58px);line-height:1.02;letter-spacing:.005em;margin-top:14px}
+.hero .foot{bottom:calc(30px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;gap:18px}
+.hero .gallery{width:170px}
+.hero .cue{width:1px;height:28px;background:rgba(255,255,255,.7);animation:cue 2.2s ease-in-out infinite}
+.fade{opacity:0;animation:fadein 1.4s .5s ease forwards}
+
+/* BODY */
+section{padding:56px 30px}
+.label{font-family:var(--sans);font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.invite .when{font-family:var(--sans);font-weight:500;font-size:26px;letter-spacing:-.005em;margin-top:14px;line-height:1.25}
+.invite .when small{display:block;font-size:17px;font-weight:400;color:var(--sub);margin-top:4px}
+.invite p{font-size:15px;line-height:1.7;color:var(--sub);margin-top:22px;letter-spacing:-.01em}
+.invite p b{color:var(--ink);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 18px;border:1px solid var(--ink);
+  border-radius:999px;font-size:14px;font-weight:500;text-decoration:none;background:none;color:var(--ink);font-family:var(--ko);cursor:pointer;
+  transition:background .2s,color .2s}
+.btn.solid{background:var(--ink);color:#fff}
+.btn:active{transform:scale(.98)}
+
+.essay{border-top:1px solid var(--line)}
+.essay h2{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.05;margin-top:16px}
+.essay .ko{font-size:14px;font-weight:600;margin-top:16px}
+.essay .txt{margin-top:28px;font-size:15px;line-height:1.85;color:var(--sub);letter-spacing:-.01em}
+.essay .txt p+p{margin-top:16px}
+
+.info{border-top:1px solid var(--line)}
+dl{margin-top:18px}
+dl div{display:grid;grid-template-columns:72px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.6}
+dt{color:var(--mute)}
+dd{color:var(--ink)}
+dd span{color:var(--sub);font-size:13px}
+
+footer{padding:40px 30px calc(48px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+footer img{width:170px;margin-left:-12px}
+footer .addr{font-family:var(--sans);font-size:12.5px;line-height:1.6;color:var(--sub)}
+
+.toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));transform:translate(-50%,12px);background:var(--ink);color:#fff;
+  font-size:13px;padding:10px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+.rv{opacity:0;transform:translateY(14px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@keyframes settle{to{transform:scale(1)}}
+@keyframes fadein{to{opacity:1}}
+@keyframes cue{0%,100%{transform:scaleY(.4);transform-origin:top;opacity:.4}50%{transform:scaleY(1);opacity:1}}
+@media (prefers-reduced-motion:reduce){
+  .hero img.ph,.fade,.hero .cue{animation:none;opacity:1;transform:none}
+  .rv{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <img class="ph" src="photo.jpg" alt="김윤환 작가의 나무 가구 — 물결처럼 흐르는 곡선의 테이블 상판">
+  <img class="house fade" src="house-w.svg" alt="ROYAL&amp;CO. HOUSE Seoul">
+  <div class="stack fade">
+    <div class="artist">YUNHWAN KIM</div>
+    <h1>UNINTENDED<br>HOUSE</h1>
+  </div>
+  <div class="foot fade">
+    <img class="gallery" src="gallery-w.svg" alt="GALLERY ROYAL&amp;CO.">
+    <div class="cue" aria-hidden="true"></div>
+  </div>
+</header>
+
+<section class="invite rv">
+  <div class="label">Opening Reception</div>
+  <div class="when">2026. 12. 4 (금)<small>오후 5시 – 8시</small></div>
+  <p><b>김윤환 : 언인텐디드 하우스</b> 오프닝에 초대합니다.<br>전시를 처음 여는 저녁에 함께해 주세요.</p>
+  <div class="btns">
+    <a class="btn solid" href="opening.ics" download>캘린더에 추가</a>
+    <a class="btn" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%85%BC%ED%98%84%EB%A1%9C%20709" target="_blank" rel="noopener">네이버 지도</a>
+    <a class="btn" href="https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%85%BC%ED%98%84%EB%A1%9C%20709" target="_blank" rel="noopener">카카오맵</a>
+  </div>
+</section>
+
+<section class="essay rv">
+  <div class="label">Exhibition</div>
+  <h2>UNINTENDED<br>HOUSE</h2>
+  <div class="ko">김윤환 : 언인텐디드 하우스</div>
+  <div class="txt">
+    <p>의도하지 않은 순간, 새로운 형태가 태어납니다.</p>
+    <p>물의 흐름을 따라 유연하게, 우연하게 변화하며<br>다시 자신만의 원형을 회복하는 해양생물.<br>작가는 그 움직임에서 생명력을 발견합니다.</p>
+    <p>손끝에서 시작된 유기적인 곡선은<br>디지털 가공과 반복적인 수작업을 거쳐<br>가구가 되고, 조각이 되고,<br>마침내 하나의 집을 이룹니다.</p>
+    <p>생명의 리듬으로 가득 찬,<br>의도하지 않은 집으로 초대합니다.</p>
+  </div>
+</section>
+
+<section class="info rv">
+  <div class="label">Information</div>
+  <dl>
+    <div><dt>오프닝</dt><dd>2026. 12. 4 (금) 17:00 – 20:00</dd></div>
+    <div><dt>전시 기간</dt><dd>2026. 12. 4 – 2027. 2. 13</dd></div>
+    <div><dt>장소</dt><dd>갤러리로얄<br><span>서울 강남구 논현로 709 로얄앤코하우스 B1</span></dd></div>
+    <div><dt>관람 시간</dt><dd>월 – 토 10:00 – 19:00<br><span>일요일·공휴일 휴관</span></dd></div>
+    <div><dt>문의</dt><dd><a href="tel:025141248">02-514-1248</a><br><span><a href="https://www.instagram.com/galleryroyal_/" target="_blank" rel="noopener">@galleryroyal_</a></span></dd></div>
+  </dl>
+  <div class="btns">
+    <button class="btn" id="copy" type="button">초대장 링크 복사</button>
+  </div>
+</section>
+
+<footer>
+  <img src="gallery-b.svg" alt="GALLERY ROYAL&amp;CO.">
+  <div class="addr">B1, 709 Nonhyeon-ro, Gangnam-gu, Seoul 06046<br>Mon – Sat 10:00 – 19:00</div>
+</footer>
+
+</div>
+<div class="toast" id="toast">링크를 복사했습니다</div>
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.15});
+    els.forEach(function(el){io.observe(el)});
+  } else { els.forEach(function(el){el.classList.add('in')}); }
+
+  var url='https://royalnco.github.io/unintended-house/', t=document.getElementById('toast');
+  function show(msg){t.textContent=msg;t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}
+  document.getElementById('copy').addEventListener('click',function(){
+    if(navigator.clipboard&&window.isSecureContext){
+      navigator.clipboard.writeText(url).then(function(){show('링크를 복사했습니다')},fallback);
+    } else fallback();
+    function fallback(){
+      var ta=document.createElement('textarea');ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');show('링크를 복사했습니다')}catch(e){show(url)}
+      document.body.removeChild(ta);
+    }
+  });
+})();
+</script>
+</body>
+</html>
